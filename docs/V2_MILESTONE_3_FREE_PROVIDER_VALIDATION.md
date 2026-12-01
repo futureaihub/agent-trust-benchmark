@@ -141,5 +141,5 @@ All 15 runs produce matching verdicts when replayed through the evaluator:
 | File | Change |
 |------|--------|
 | `scripts/validate_milestone3.py` | Updated for OpenRouter: base_url, api_key, model, system_prompt |
-| `docs/milestone3_results.json` | 15 run results with full evidence |
+| `docs/milestone3_results.json` | Held the 15 run results at the time. Regenerated since — see the note at the top of this file. |
 | `docs/V2_MILESTONE_3_FREE_PROVIDER_VALIDATION.md` | This report |
